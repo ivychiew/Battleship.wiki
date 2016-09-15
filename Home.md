@@ -19,7 +19,7 @@ Battleship is a type of the guessing game for two players. In this game, each pl
 # Game screens and flow #
 
 The gameplay grid for the players ingame:
-![battleshipgrid](wiki/battleshipgrid.png)
+
 
 # User Interface #
 
