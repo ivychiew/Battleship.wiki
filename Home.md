@@ -5,6 +5,8 @@
 3. Sharon Lo Ying Ying
 4. Vivien Chiew Chow Mann
 
+**Game Title:** Battleship
+
 ---
 
 # Overview of the gameplay #
