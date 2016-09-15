@@ -12,7 +12,7 @@
 ---
 
 # Gameplay #
-
+![](wiki/rail.jpg)
 --- 
 
 # Assets #
