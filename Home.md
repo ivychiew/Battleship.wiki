@@ -1,5 +1,5 @@
 # Team and Title Details #
 
-*** 
+---
 
-#dog#
+# Overview of the gameplay #
