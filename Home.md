@@ -18,7 +18,21 @@ Battleship is a type of the guessing game for two players. In this game, each pl
 
 # Game screens and flow #
 
-The gameplay grid for the players ingame:
+# intro/Splash screen
+![splash](wiki/splashupdated.png)
+This is the splash screens which also functions as a menu screen. After the players have entered their names, the next screen will be shown.
+
+# Option screen
+![option](wiki/option.png)
+The players choose how to strategically place their battleships in the grid provided then proceed to the next screen.
+
+# In-game screen
+![ingame](wiki/startgame.png)
+The players commence their battle until one of the players get all their battleships destroyed, then it is game over and will proceed to the next screen.
+
+# Score 
+![](wiki/endgamescore.png)
+The winning player will get to have his or her score shown and the user will have the option to start the game all over again.
 
 
 # User Interface #
