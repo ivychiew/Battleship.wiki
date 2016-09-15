@@ -13,7 +13,7 @@
 
 # Game screens and flow #
 
-The gameplay grid for the players:
+The gameplay grid for the players ingame:
 ![battleshipgrid](wiki/battleshipgrid.png)
 
 # User Interface #
