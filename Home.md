@@ -1,5 +1,10 @@
-
+![alga](wiki/trafalgar.jpg)
 # Team and Title Details #
+**Team members:**
+1. Darren Wong Siew Ding
+2. Joseph Sim Wei Min
+3. Sharon Lo Ying Ying
+4. Vivien Chiew Chow Mann
 
 ---
 
@@ -12,7 +17,7 @@
 ---
 
 # Gameplay #
-![](wiki/rail.jpg)
+
 --- 
 
 # Assets #
