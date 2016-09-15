@@ -8,6 +8,9 @@
 ---
 
 # Overview of the gameplay #
+Overview of the Gameplay
+Battleship is a type of the guessing game for two players. In this game, each player is given two square boards. At the start of the game, each player will be asked to put their ships on their own board according to their liking. The game will start after both players have done arranging their ships on the board. When the game starts, the players will be asked one-by-one to guess where their opponent has placed the ship by clicking on the grids on the board. The ship is completely destroyed when the player hits all part of the ship. The game will end when one of the player has no more ship available. The platform that will be used in this game is computer and the interface will be designed with colors and images such as ships and board. To make the game more interesting, the music of ocean sound will be played as the background music and different “Bomb!” sound will be played when the players successfully hit the opponent’s ship of missed the hit.
+
 
 ---
 
