@@ -22,17 +22,20 @@ The gameplay grid for the players ingame:
 
 
 # User Interface #
+* Splash screen
+![](wiki/splash.png)
 
 * Menu screen
-
+![option](wiki/option.png)
 User should be able to select start game on the menu screen and choose to play between 2 players or play against AI.
 
 * In-Game screen
+![ingame](wiki/startgame.png)
 
 In the game, each player first need to place all five battleships onto the board. After placing all the battleships, the players will take turns to select the tiles that they want to hit. If a battleship is hit, the 'hit battleship' sound effect will be played and the tile will be placed with a 'X' mark. If the player do not hit the battleship (hit water), the 'hit water' sound effect will be played and the tile will also be added with the 'X' mark. When a battleship is destroyed, the image of the battleship will turn into the image of destroyed battleship.
 
 * End game screen
-
+![](wiki/endgamescore.png)
 The end screen will be displayed when all the battleships of one of the player has been destroyed. The end game screen will also display the result of the player ('Win'/'Lose') simultaneously with the 'Victory' or 'Defeat' sound effect.
 
 ---
