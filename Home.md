@@ -39,11 +39,11 @@ To sink all of the opponent’s ships by correctly guessing their location.
 ###Setup#
 A player will be given a board with two girds, one of each type of ship and an amount of hit and miss marker points. The specifications of the ships and sizes include: 
 
-*Carrier – Size 5.* 
-*Battleship – Size 4.* 
-*Cruiser – Size 3.* 
-*Submarine – Size 3.* 
-*Destroyer – Size 2. *
+1.Carrier – Size 5.
+2.Battleship – Size 4.
+3.Cruiser – Size 3.
+4.Submarine – Size 3. 
+5.Destroyer – Size 2. 
 
 Each ship must be placed horizontally or vertically (not diagonally) across grid spaces, and cannot hang over the grid. Ships can touch each other, but can’t both be on the same place. 
 
