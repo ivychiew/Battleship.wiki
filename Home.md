@@ -22,21 +22,19 @@ The gameplay grid for the players ingame:
 
 
 # User Interface #
-* Splash screen
-![splash](wiki/splashupdated.png)
-
 * Menu screen
-![option](wiki/option.png)
-User should be able to select start game on the menu screen and choose to play between 2 players or play against AI.
+![splash](wiki/splashupdated.png)
+In the menu screen, player can set their name and choose to start game. Next, the player will choose an option for playing against another player or to play against AI.
 
 * In-Game screen
+![option](wiki/option.png)
+In the game, each player first need to place all five battleships onto the board.
 ![ingame](wiki/startgame.png)
-
-In the game, each player first need to place all five battleships onto the board. After placing all the battleships, the players will take turns to select the tiles that they want to hit. If a battleship is hit, the 'hit battleship' sound effect will be played and the tile will be placed with a 'X' mark. If the player do not hit the battleship (hit water), the 'hit water' sound effect will be played and the tile will also be added with the 'X' mark. When a battleship is destroyed, the image of the battleship will turn into the image of destroyed battleship.
+After placing all the battleships, the players will take turns to select the tiles that they want to hit. If a battleship is hit, the 'hit battleship' sound effect will be played and the tile will be placed with a 'X' mark. If the player do not hit the battleship (hit water), the 'hit water' sound effect will be played and the tile will also be added with the 'X' mark. When a battleship is destroyed, the image of the battleship will turn into the image of destroyed battleship.
 
 * End game screen
 ![](wiki/endgamescore.png)
-The end screen will be displayed when all the battleships of one of the player has been destroyed. The end game screen will also display the result of the player ('Win'/'Lose') simultaneously with the 'Victory' or 'Defeat' sound effect.
+The end screen will be displayed when all the battleships of one of the player has been destroyed. The end game screen will also display the result/score of the player simultaneously with the 'Victory' or 'Defeat' sound effect. The player can also choose to play again.
 
 ---
 
@@ -54,11 +52,11 @@ To sink all of the opponent’s ships by correctly guessing their location.
 ###Setup#
 A player will be given a board with two girds, one of each type of ship and an amount of hit and miss marker points. The specifications of the ships and sizes include: 
 
-* Carrier – Size 5.
+* Aircraftcarrier – Size 5.
 * Battleship – Size 4.
-* Cruiser – Size 3.
+* Frigate – Size 3.
 * Submarine – Size 3. 
-* Destroyer – Size 2. 
+* Minesweeper – Size 2. 
 
 Each ship must be placed horizontally or vertically (not diagonally) across grid spaces, and cannot hang over the grid. Ships can touch each other, but can’t both be on the same place. 
 
@@ -75,11 +73,11 @@ Images:
 * Menu screen to start the game
 * Image of the board
 * Images of different battleships
-  1. Carrier
-  2. Submarine
-  3. Destroyer
-  4. Battleship
-  5. Cruiser
+  1. Aircraftcarrier
+  2. Battleship
+  3. Frigate
+  4. Submarine
+  5. Minesweeper
 * Images of destroyed battleships
 * Image of the tiles is hit
 * End screen to display the result/score
