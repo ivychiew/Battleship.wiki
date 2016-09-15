@@ -1,4 +1,3 @@
-![alga](wiki/trafalgar.jpg)
 # Team and Title Details #
 **Team members:**
 1. Darren Wong Siew Ding
@@ -12,11 +11,21 @@
 
 ---
 
+# Game screens and flow #
+
+---
+
 # User Interface #
 
 ---
 
 # Gameplay #
+
+Once it is determined who will go first, that person will pick a square at random, calling it by its reference of column reference, row number (C3 for example). This represents their firing a missile directly at that square. If the opposing player has any part of one of their ships positioned on this square they must call “hit” and mark on their battlefield (first grid) which part has been hit. 
+
+Equally the attacking player will place an “X” on their blank grid (the mirror of their opponents field) to show a hit. In this instance the first player will now be allowed to make another guess. This continues until the attacking player misses.
+
+As soon as the attacking player misses, whether it is the first or fifth guess, the tables are turned and the second player may now start making guesses in exactly the same way.
 
 --- 
 
