@@ -23,7 +23,7 @@ The gameplay grid for the players ingame:
 
 # User Interface #
 * Splash screen
-![splash](wiki/splash.png)
+![splash](wiki/splashupdated.png)
 
 * Menu screen
 ![option](wiki/option.png)
