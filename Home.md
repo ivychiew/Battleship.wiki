@@ -1,4 +1,3 @@
-![](wiki/rail.jpg)![alga](wiki/trafalgar.jpg)
 # Team and Title Details #
 **Team members:**
 1. Darren Wong Siew Ding
