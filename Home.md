@@ -1,9 +1,9 @@
 # Team and Title Details #
 **Team members:**
-1. Darren Wong Siew Ding <br/>
-2. Joseph Sim Wei Min
-3. Sharon Lo Ying Ying
-4. Vivien Chiew Chow Mann
+*  Darren Wong Siew Ding 
+*  Joseph Sim Wei Min
+*  Sharon Lo Ying Ying
+*  Vivien Chiew Chow Mann
 
 **Game Title:** Battleship
 
