@@ -1,4 +1,4 @@
-# Team and Title Details #
+![](wiki/boat.png)# Team and Title Details #
 
 ---
 
