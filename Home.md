@@ -60,11 +60,11 @@ Images:
 * Menu screen to start the game
 * Image of the board
 * Images of different battleships
-  1. Patrol Boat
+  1. Carrier
   2. Submarine
   3. Destroyer
   4. Battleship
-  5. Aircraft Carrier
+  5. Cruiser
 * Images of destroyed battleships
 * Image of the tiles is hit
 * End screen to display the result/score
