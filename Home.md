@@ -41,6 +41,7 @@ Images:
   4. Battleship
   5. Aircraft Carrier
 * Images of destroyed battleships
+* Image of the tiles is hit
 * End screen to display the result/score
 
 Sound:
