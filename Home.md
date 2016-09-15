@@ -31,5 +31,27 @@ As soon as the attacking player misses, whether it is the first or fifth guess, 
 --- 
 
 # Assets #
+Images:
+* Menu screen to start the game
+* Image of the board
+* Images of different battleships
+  1. Patrol Boat
+  2. Submarine
+  3. Destroyer
+  4. Battleship
+  5. Aircraft Carrier
+* Images of destroyed battleships
+* End screen to display the result/score
+
+Sound:
+* Background music
+* Hit battleship sound effect
+* Hit water sound effect
+* Sink sound effect
+* Win game sound effect
+* Lose game sound effect
+
+Others:
+* Computer AI
 
 --- 
