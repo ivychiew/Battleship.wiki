@@ -66,7 +66,6 @@ To sink all of the opponent’s ships by correctly guessing their location.
 ###Setup#
 A player will be given a board with two girds, one of each type of ship and an amount of hit and miss marker points. The specifications of the ships and sizes include: 
 
-![](ships.jpg)
 * Aircraftcarrier – Size 5.
 * Battleship – Size 4.
 * Frigate – Size 3.
