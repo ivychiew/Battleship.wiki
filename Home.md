@@ -224,6 +224,7 @@ Below are the files which require fix:
 
 ---
 # Code Documentation Report
+The list below shows how much of the files have been documented. The files which have not been completely documented are listed in the TODO list. In the TODO list, the parts that do not have documentation are included as well.
 ![](wiki/codedocumentationlist.png)
 
 ---
