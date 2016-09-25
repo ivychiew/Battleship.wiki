@@ -127,3 +127,23 @@ List of all files and what they are for:
 * \battleships\src – This file contains all the object-oriented C# programming files for the Battleship game.
 * \battleships\tmp – This file is empty and presumably an abbreviation for “temporary”.
 
+---
+
+# Functional Issues of the Battleship program #
+## Splash screen: ##
+The “Setup” part of the game does not actually set the difficulty of the game. The difficulty of the game does not really show any differences even though the player chooses one of the option. For example, the size of the board is still the same for all type of the difficulty. Besides, when the player clicked on one of the option, the option is not highlighted. This make it hard for the player to know what is the current difficulty set for the game.
+
+![](wiki/splashscreendifficulty.png)
+
+## Option screen (positioning of battleships): ##
+* The positioning function is not working properly. When the player clicked on the cell of the board, the boat is not placed according to the player’s choice, but moved randomly to other cells. 
+
+* At the same phase, the “↑” and “→” buttons which is assumed to be used to move the ships are not working properly. Sometimes when the button is clicked, it tells the player there is an error by playing the “Error” sound effect and disable the “play” button. The current ship selected will also disappear from the board. When it is working, it does not move the ships accordingly.
+
+![](wiki/optionscreen.png)
+The screenshot above shows that the current selected ship disappeared after click the “↑” button.
+
+## Gameplay phase: ##
+* The calculation for the “Shots” is not correct. By referring to the figure below, it was found that the number of shots is showing 36 instead of 35 (14 + 21 = 35). 
+
+![](wiki/gameplaycalculation.png)
