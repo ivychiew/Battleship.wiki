@@ -181,3 +181,41 @@ The screenshot above shows that the current selected ship disappeared after clic
 * I am not sure in what way exactly does the difficulty increases, so, board size that increases together with the difficulty can be implemented instead.
 * Add tooltips to the buttons in the game to prompt the user of what the buttons does.
 
+---
+# TODO, BUG, FIXME
+## TODO
+Below are the files which have missing comments/description:
+### GameController.vb
+Missing comment in “Sub New”, “Private Sub PlayerHitSequence” and “Private Sub PlayMissSequence”
+
+### GameLogic.vb
+Missing comment in “Public Sub Main”
+
+### GameResource.vb
+Missing comments for most parts: “Private Sub LoadFonts”, “Private Sub LoadImages”, “Private Sub LoadSounds”, “Private Sub LoadMusic”, “Private Sub ShowLoadingScreen”, “Private Sub PlaySwinGameIntro”, “Private Sub LoadImages”, “Private Sub ShowMessage”, “Private Sub EndLoadingScreen”…
+
+### UltilityFunctions.vb
+Missing comments for “Private Sub AddExplosion”, “Private Sub AddSplash”, “Private Sub AddAnimation”, “Private Sub UpdateAnimations”, “Private Sub DrawAnimations” and  “Private Sub DrawAnimationSequence”
+
+### Model\AIHardPlayer.vb
+Missing comment for “Friend Sub New” and “Public Sub New”. Missing parameter decsription in comment for “Private Sub RemoveShotsAround” and “Private Sub ProcessHit”
+
+### Model\AIMediumPlayer.vb
+Missing comment for “Public Sub New”
+
+### Model\AIPlayer.vb
+Missing comment for “Public Sub New”
+
+### Model\BattleShipsGame.vb
+Missing parameter description in comment for “Public Sub AddDeployedPlayer”
+
+### Model\Player.vb
+Missing comments for “Public Sub New”, “Public ReadOnly Property IsDestroyed”, “Public ReadOnly Property Hits”, “Public ReadOnly Property Score” and “Public Overridable Sub RandomizeDeployment”
+
+### Model\Ship.vb
+Missing comments for “Public ReadOnly Property Column”, “Public ReadOnly Property Direction”, “Public Sub New”, “Public Sub Hit” and “Public ReadOnly Property IsDestroyed”. Missing parameter description in comment for “Friend Sub Deployment”.
+
+### Model\ShipName.vb
+Missing comments for each of the ship name.
+
+
