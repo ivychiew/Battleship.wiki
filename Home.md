@@ -156,7 +156,7 @@ The screenshot above shows that the current selected ship disappeared after clic
 *The button that functions as a random battleship placement action may output the error sound sometimes. Speculatively, the battleships might have intersected each other before been re-positioned hence the error sound.
 *The “play” button that functions as a start game action may disappear or disappear once licked. For example, after the player has placed their battleships and clicked the “play” button, it will output an error message “Ship can’t fit on the board” even though the ships are aligned properly on the board. This is shown in the picture below.
 
-![BattleshipPositioningArrowError](wiki/darrensetup)
+![BattleshipPositioningArrowError](wiki/darrensetup.png)
 * The error indication is not always accurate. For example, the play button when placed might output a “Ship can’t fit on board” message, or when the set battleship’s orientation button “↑” and “→” will produce an error sound.
 
 
@@ -167,9 +167,9 @@ The screenshot above shows that the current selected ship disappeared after clic
 
 ##Scoreboard phase: ##
 * The Battleship game’s result screen will not show past users’ high scores. For example, after a player opened the game, won a place in the score board, and then exit the game, his or her score will not be shown  on the high scores board the next time another player started the game.  The two images below  shows that the player “FUK” achieved a score of 41 at the 7th place, Figure 2 shows that the next time another player opened the game, the player “DAR” achieved a score of 42, also winning the 7th place and technically a rank above the player “FUK”. However, the score for the player “FUK” is not shown on the scoreboard.
-![resultscreenerror1](wiki/darrenresultscreen)
+![resultscreenerror1](wiki/darrenresultscreenp.png)
 
-![resultscreenerror2](wiki/darrenresultscreen2)
+![resultscreenerror2](wiki/darrenresultscreen2.png)
 
 ---
 # Suggestions (improvements or new features that can be added into the game): #
