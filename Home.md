@@ -110,20 +110,20 @@ Others:
 --- 
 
 List of all files and what they are for:
-![mainfile](wiki/battleshipsmain)
+![mainfile](wiki/battleshipsmain.png)
 * \Battleships – This file is the main game file containing several sub files which will be listed below. This file enables the game to be built and run. It also contains a contributors text document which contains the names of those who contributed towards the making of this game.
 
-![debugfiles](wiki/battleshipsdebug)
+![debugfiles](wiki/battleshipsdebug.png)
 * \Bin\Debug – This file contains a collection of dynamic-link library (DLL) files which allows the program to share codes and data which enables developers to upgrade functionality without requiring recompilation. This file also contains the main battleships.pdb (program database file) that contains the debugging and project state information. The main battleships.exe file enables the operating system to load the DLL files and run the program.
 
-![resourcesfile](wiki/battleshipsresources)
+![resourcesfile](wiki/battleshipsresources.png)
 * \battleships\bin\debug\resources – This file contains all the resources required by the program to run. It contains the animations file for the splash screen and startup graphics, bundles file which loads the resources used by splash screen and also the fonts, sounds images used. The fonts file contains the fonts used by the game, the images file contains the images used by the game, the panels file load the board of the game and finally the sounds file contains the sounds effect used by the game. The highscores text document file contains the high score of the players of the game and the SwinGame icon file contains the logo used by the game.
 
-![gamelibrary](wiki/battleshipslibrary)
+![gamelibrary](wiki/battleshipslibrary.png)
 * \battleships\lib –This file contains all the library files such as dynamic library (dylib) files which are loaded at runtime and the dynamic-link library (DLL) files which make up the swinGame library.
 * \battleships\Resources – This file is an exact duplicate of the resources file found in \battleships\bin\debug\resources. It presumably functions the same as the other duplicate or it might have been a mistake did by the developer.
 
-![srcfiles](wiki/battleshipssrc)
+![srcfiles](wiki/battleshipssrc.png)
 * \battleships\src – This file contains all the object-oriented C# programming files for the Battleship game.
 * \battleships\tmp – This file is empty and presumably an abbreviation for “temporary”.
 
