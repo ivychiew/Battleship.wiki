@@ -172,16 +172,6 @@ The screenshot above shows that the current selected ship disappeared after clic
 ![resultscreenerror2](wiki/darrenresultscreen2.png)
 
 ---
-# Suggestions (improvements or new features that can be added into the game): #
-* An instruction page should be created to tell the players how to play the game
-* Button at the splash page should be bigger so that it will be more noticeable
-* At the end of the game, the scores of the player and the AI should be shown and the winner the game should be displayed.
-* The player should be able to enter more than 3 characters for their name for the score page.
-* Change the background music of the game as it fits more for a horror game rather than a battleship game.
-* I am not sure in what way exactly does the difficulty increases, so, board size that increases together with the difficulty can be implemented instead.
-* Add tooltips to the buttons in the game to prompt the user of what the buttons does.
-
----
 # TODO, BUG, FIXME
 ## TODO
 Below are the files which have missing comments/description:
@@ -231,4 +221,16 @@ Below are the files which require fix:
 
 ### UtilityFunction.vb
 “Private Sub DrawCustomField” contains code in comment form
+
+---
+# Suggestions (improvements or new features that can be added into the game): #
+* An instruction page should be created to tell the players how to play the game
+* Button at the splash page should be bigger so that it will be more noticeable
+* At the end of the game, the scores of the player and the AI should be shown and the winner the game should be displayed.
+* The player should be able to enter more than 3 characters for their name for the score page.
+* Change the background music of the game as it fits more for a horror game rather than a battleship game.
+* I am not sure in what way exactly does the difficulty increases, so, board size that increases together with the difficulty can be implemented instead.
+* Add tooltips to the buttons in the game to prompt the user of what the buttons does.
+
+
 
