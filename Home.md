@@ -167,7 +167,7 @@ The screenshot above shows that the current selected ship disappeared after clic
 
 ##Scoreboard phase: ##
 * The Battleship game’s result screen will not show past users’ high scores. For example, after a player opened the game, won a place in the score board, and then exit the game, his or her score will not be shown  on the high scores board the next time another player started the game.  The two images below  shows that the player “FUK” achieved a score of 41 at the 7th place, Figure 2 shows that the next time another player opened the game, the player “DAR” achieved a score of 42, also winning the 7th place and technically a rank above the player “FUK”. However, the score for the player “FUK” is not shown on the scoreboard.
-![resultscreenerror1](wiki/darrenresultscreenp.png)
+![resultscreenerror1](wiki/darrenresultscreen.png)
 
 ![resultscreenerror2](wiki/darrenresultscreen2.png)
 
