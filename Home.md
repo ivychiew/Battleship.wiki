@@ -223,6 +223,10 @@ Below are the files which require fix:
 “Private Sub DrawCustomField” contains code in comment form
 
 ---
+# Code Documentation Report
+![](wiki/codedocumentationlist.png)
+
+---
 # Suggestions (improvements or new features that can be added into the game): #
 * An instruction page should be created to tell the players how to play the game
 * Button at the splash page should be bigger so that it will be more noticeable
