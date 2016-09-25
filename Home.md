@@ -1,25 +1,78 @@
 # Team and Title Details #
 **Team members:**
-1. Darren Wong Siew Ding
-2. Joseph Sim Wei Min
-3. Sharon Lo Ying Ying
-4. Vivien Chiew Chow Mann
+*  Darren Wong Siew Ding 
+*  Joseph Sim Wei Min
+*  Sharon Lo Ying Ying
+*  Vivien Chiew Chow Mann
+
+**Game Title:** Battleship
 
 ---
 
 # Overview of the gameplay #
 
+Battleship is a type of the guessing game for two players. In this game, each player is given two square boards. At the start of the game, each player will be asked to put their ships on their own board according to their liking. The game will start after both players have done arranging their ships on the board. When the game starts, the players will be asked one-by-one to guess where their opponent has placed the ship by clicking on the grids on the board. The ship is completely destroyed when the player hits all part of the ship. The game will end when one of the player has no more ship available. The platform that will be used in this game is computer and the interface will be designed with colors and images such as ships and board. To make the game more interesting, the music of ocean sound will be played as the background music and different “Bomb!” sound will be played when the players successfully hit the opponent’s ship of missed the hit.
+
+
 ---
 
 # Game screens and flow #
 
----
+# intro/Splash screen
+![splash](wiki/splashupdated.png)
+This is the splash screens which also functions as a menu screen. After the players have entered their names, the next screen will be shown.
+
+# Option screen
+![option](wiki/option.png)
+The players choose how to strategically place their battleships in the grid provided then proceed to the next screen.
+
+# In-game screen
+![ingame](wiki/startgame.png)
+The players commence their battle until one of the players get all their battleships destroyed, then it is game over and will proceed to the next screen.
+
+# Score 
+![](wiki/endgamescore.png)
+The winning player will get to have his or her score shown and the user will have the option to start the game all over again.
+
 
 # User Interface #
+* Menu screen
+![splash](wiki/splashupdated.png)
+In the menu screen, player can set their name and choose to start game. Next, the player will choose an option for playing against another player or to play against AI.
+
+* In-Game screen
+![option](wiki/option.png)
+In the game, each player first need to place all five battleships onto the board.
+![ingame](wiki/startgame.png)
+After placing all the battleships, the players will take turns to select the tiles that they want to hit. If a battleship is hit, the 'hit battleship' sound effect will be played and the tile will be placed with a 'X' mark. If the player do not hit the battleship (hit water), the 'hit water' sound effect will be played and the tile will also be added with the 'X' mark. When a battleship is destroyed, the image of the battleship will turn into the image of destroyed battleship. Players will continue to attack each other until one of the player has sunk all the opponent's battleships.
+
+* End game screen
+![](wiki/endgamescore.png)
+The end screen will be displayed when all the battleships of one of the player has been destroyed. The score/result of the player be shown simultaneously with the 'Victory' or 'Defeat' sound effect playing in the background. The player can also choose to restart the game.
 
 ---
 
 # Gameplay #
+Battleship is a guessing game between two players where the players will try to guess the location of five ships that the opponent has hidden on a grid. Players take turns calling out a row and column, attempting to name a square containing enemy ships.  
+###Players# 
+2 Players
+
+###Contents#
+Each player gets a board with two grids, five ships, and a bunch of hit and miss markers. 
+
+###Goal#
+To sink all of the opponent’s ships by correctly guessing their location. 
+
+###Setup#
+A player will be given a board with two girds, one of each type of ship and an amount of hit and miss marker points. The specifications of the ships and sizes include: 
+
+* Aircraftcarrier – Size 5.
+* Battleship – Size 4.
+* Frigate – Size 3.
+* Submarine – Size 3. 
+* Minesweeper – Size 2. 
+
+Each ship must be placed horizontally or vertically (not diagonally) across grid spaces, and cannot hang over the grid. Ships can touch each other, but can’t both be on the same place. 
 
 Once it is determined who will go first, that person will pick a square at random, calling it by its reference of column reference, row number (C3 for example). This represents their firing a missile directly at that square. If the opposing player has any part of one of their ships positioned on this square they must call “hit” and mark on their battlefield (first grid) which part has been hit. 
 
@@ -30,5 +83,28 @@ As soon as the attacking player misses, whether it is the first or fifth guess, 
 --- 
 
 # Assets #
+Images:
+* Menu screen to start the game
+* Image of the board
+* Images of different battleships
+  1. Aircraftcarrier
+  2. Battleship
+  3. Frigate
+  4. Submarine
+  5. Minesweeper
+* Images of destroyed battleships
+* Image of the tiles is hit
+* End screen to display the result/score
+
+Sound:
+* Background music
+* Hit battleship sound effect
+* Hit water sound effect
+* Sink sound effect
+* Victory game sound effect
+* Defeat sound effect
+
+Others:
+* Computer AI
 
 --- 
