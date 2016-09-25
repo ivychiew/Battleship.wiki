@@ -147,3 +147,10 @@ The screenshot above shows that the current selected ship disappeared after clic
 * The calculation for the “Shots” is not correct. By referring to the figure below, it was found that the number of shots is showing 36 instead of 35 (14 + 21 = 35). 
 
 ![](wiki/gameplaycalculation.png)
+
+---
+# Suggestions (improvements or new features that can be added into the game): #
+* An instruction page should be created to tell the players how to play the game
+* Button at the splash page should be bigger so that it will be more noticeable
+* At the end of the game, the scores of the player and the AI should be shown and the winner the game should be displayed.
+* The player should be able to enter more than 3 characters for their name for the score page.
