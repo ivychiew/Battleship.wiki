@@ -110,22 +110,31 @@ Others:
 --- 
 
 List of all files and what they are for:
+##\battleships##
 ![mainfile](wiki/battleshipsmain.png)
-* \Battleships – This file is the main game file containing several sub files which will be listed below. This file enables the game to be built and run. It also contains a contributors text document which contains the names of those who contributed towards the making of this game.
+This file is the main game file containing several sub files which will be listed below. This file enables the game to be built and run. It also contains a contributors text document which contains the names of those who contributed towards the making of this game.
 
+##\bin\Debug##
 ![debugfiles](wiki/battleshipsdebug.png)
-* \Bin\Debug – This file contains a collection of dynamic-link library (DLL) files which allows the program to share codes and data which enables developers to upgrade functionality without requiring recompilation. This file also contains the main battleships.pdb (program database file) that contains the debugging and project state information. The main battleships.exe file enables the operating system to load the DLL files and run the program.
+*This file contains a collection of dynamic-link library (DLL) files which allows the program to share codes and data which enables developers to upgrade functionality without requiring recompilation. This file also contains the main battleships.pdb (program database file) that contains the debugging and project state information. The main battleships.exe file enables the operating system to load the DLL files and run the program.
 
+##\battleships\bin\Debug\Resources##
 ![resourcesfile](wiki/battleshipsresources.png)
-* \battleships\bin\debug\resources – This file contains all the resources required by the program to run. It contains the animations file for the splash screen and startup graphics, bundles file which loads the resources used by splash screen and also the fonts, sounds images used. The fonts file contains the fonts used by the game, the images file contains the images used by the game, the panels file load the board of the game and finally the sounds file contains the sounds effect used by the game. The highscores text document file contains the high score of the players of the game and the SwinGame icon file contains the logo used by the game.
+*This file contains all the resources required by the program to run. It contains the animations file for the splash screen and startup graphics, bundles file which loads the resources used by splash screen and also the fonts, sounds images used. The fonts file contains the fonts used by the game, the images file contains the images used by the game, the panels file load the board of the game and finally the sounds file contains the sounds effect used by the game. The highscores text document file contains the high score of the players of the game and the SwinGame icon file contains the logo used by the game.
 
+##\battleships\lib##
 ![gamelibrary](wiki/battleshipslibrary.png)
-* \battleships\lib –This file contains all the library files such as dynamic library (dylib) files which are loaded at runtime and the dynamic-link library (DLL) files which make up the swinGame library.
-* \battleships\Resources – This file is an exact duplicate of the resources file found in \battleships\bin\debug\resources. It presumably functions the same as the other duplicate or it might have been a mistake did by the developer.
+*This file contains all the library files such as dynamic library (dylib) files which are loaded at runtime and the dynamic-link library (DLL) files which make up the swinGame library.
 
+##\battleships\Resources##
+*This file is an exact duplicate of the resources file found in \battleships\bin\debug\resources. It presumably functions the same as the other duplicate or it might have been a mistake did by the developer.
+
+##\battleships\src##
 ![srcfiles](wiki/battleshipssrc.png)
-* \battleships\src – This file contains all the object-oriented C# programming files for the Battleship game.
-* \battleships\tmp – This file is empty and presumably an abbreviation for “temporary”.
+*This file contains all the object-oriented C# programming files for the Battleship game.
+
+##\battleships\tmp##
+*This file is empty and presumably an abbreviation for “temporary”.
 
 ---
 
@@ -143,10 +152,24 @@ The “Setup” part of the game does not actually set the difficulty of the gam
 ![](wiki/optionscreen.png)
 The screenshot above shows that the current selected ship disappeared after click the “↑” button.
 
+*The two buttons “↑” and “→” which sets the placement orientation of the battleships works as it is supposed to but can only be properly accessed using the directional keypads. Only the “→” buttons can be clicked but to select the button “↑”, the directional key corresponding to the button needs to be pressed.
+*The button that functions as a random battleship placement action may output the error sound sometimes. Speculatively, the battleships might have intersected each other before been re-positioned hence the error sound.
+*The “play” button that functions as a start game action may disappear or disappear once licked. For example, after the player has placed their battleships and clicked the “play” button, it will output an error message “Ship can’t fit on the board” even though the ships are aligned properly on the board. This is shown in the picture below.
+
+![BattleshipPositioningArrowError](wiki/darrensetup)
+* The error indication is not always accurate. For example, the play button when placed might output a “Ship can’t fit on board” message, or when the set battleship’s orientation button “↑” and “→” will produce an error sound.
+
+
 ## Gameplay phase: ##
 * The calculation for the “Shots” is not correct. By referring to the figure below, it was found that the number of shots is showing 36 instead of 35 (14 + 21 = 35). 
 
 ![](wiki/gameplaycalculation.png)
+
+##Scoreboard phase: ##
+* The Battleship game’s result screen will not show past users’ high scores. For example, after a player opened the game, won a place in the score board, and then exit the game, his or her score will not be shown  on the high scores board the next time another player started the game.  The two images below  shows that the player “FUK” achieved a score of 41 at the 7th place, Figure 2 shows that the next time another player opened the game, the player “DAR” achieved a score of 42, also winning the 7th place and technically a rank above the player “FUK”. However, the score for the player “FUK” is not shown on the scoreboard.
+![resultscreenerror1](wiki/darrenresultscreen)
+
+![resultscreenerror2](wiki/darrenresultscreen2)
 
 ---
 # Suggestions (improvements or new features that can be added into the game): #
@@ -154,3 +177,7 @@ The screenshot above shows that the current selected ship disappeared after clic
 * Button at the splash page should be bigger so that it will be more noticeable
 * At the end of the game, the scores of the player and the AI should be shown and the winner the game should be displayed.
 * The player should be able to enter more than 3 characters for their name for the score page.
+* Change the background music of the game as it fits more for a horror game rather than a battleship game.
+* I am not sure in what way exactly does the difficulty increases, so, board size that increases together with the difficulty can be implemented instead.
+* Add tooltips to the buttons in the game to prompt the user of what the buttons does.
+
