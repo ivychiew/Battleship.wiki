@@ -218,4 +218,17 @@ Missing comments for “Public ReadOnly Property Column”, “Public ReadOnly P
 ### Model\ShipName.vb
 Missing comments for each of the ship name.
 
+## FIXME
+Below are the files which require fix:
+### DeploymentController.vb
+“Public Sub Deployment()”  contains code in comment form
+
+### GameController.vb
+ “Public Sub StartGame()” and “Private Sub EndGame()” contain code in comment form
+
+### MenuController.vb
+“Public Sub DrawMainMenu()”, “Public Sub DrawGameMenu()”, “Public Sub DrawSettings()” and “Private Sub DrawButtons()”  contain code in comment form
+
+### UtilityFunction.vb
+“Private Sub DrawCustomField” contains code in comment form
 
