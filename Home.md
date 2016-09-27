@@ -247,4 +247,4 @@ The file includes options to include another player into the game, whilst when t
 
 
 
-![](vivExampleCode.JPG)
+![](vivExampleCode.jpg)
