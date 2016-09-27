@@ -237,5 +237,13 @@ The list below shows how much of the files have been documented. The files which
 * I am not sure in what way exactly does the difficulty increases, so, board size that increases together with the difficulty can be implemented instead.
 * Add tooltips to the buttons in the game to prompt the user of what the buttons does.
 
+---
+# Files tat are not used and not needed # 
+
+## Not Needed # 
+### BattleShipsGame.vb # 
+
+The file includes options to include another player into the game, whilst when the game is executed, there are no signs or options to add another player into the game. Rather than displaying any valid options, the game only allows you to play against an AI. 
+
 
 
