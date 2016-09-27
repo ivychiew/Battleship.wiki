@@ -245,4 +245,4 @@ The list below shows how much of the files have been documented. The files which
 
 The file includes options to include another player into the game, whilst when the game is executed, there are no signs or options to add another player into the game. Rather than displaying any valid options, the game only allows you to play against an AI. 
 
-![](vivExampleCode.jpg)
+![Battleship](unusedcode1)
