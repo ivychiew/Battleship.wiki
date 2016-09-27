@@ -241,7 +241,29 @@ The list below shows how much of the files have been documented. The files which
 # Files that are not used and not needed 
 
 
-# BattleShipsGame.vb 
+## BattleShipsGame.vb 
 
 The file includes options to include another player into the game, whilst when the game is executed, there are no signs or options to add another player into the game. Rather than displaying any valid options, the game only allows you to play against an AI. 
+
 ![](wiki/unusedcode.JPG)
+
+The image above shows a snippet of code from BattheShipsGame.vb that was meant to be deployed as an option to add another human player. There was no available option shown in the welcome splash screen to enable a 2 player choice, thus the code is redundant and is not used within the application. 
+
+## Not needed files 
+
+* AIHardPLayer.vb 
+* AIMediumPLayer.vb 
+* AIOption.vb 
+
+The files mentioned above are proven to not be needed within the game files even though there are given options for selective difficulty, it has been investigated that the difficult levels do not change and still feels like the same level on Easy Mode. 
+
+* ShipName.vb
+
+The file is not required as Ship.vb has already stored the names of the ship within the code. 
+
+* ResultofAttack.vb 
+
+There is another similar file that called AttackResult.vb that stores similar features.
+
+
+
